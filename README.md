@@ -1,5 +1,7 @@
 # video transcription pipeline (goose-cli + rocm)
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 5-stage video transcription pipeline with observability, resume, batch mode, and firecracker microvm dispatch. runs on amd gpu via rocm docker, triggered from mac mini over ssh.
 
 refactored from [kiro-cli-custom-agent-screenpal-video-transcription](https://github.com/chasko-labs/kiro-cli-custom-agent-screenpal-video-transcription)
